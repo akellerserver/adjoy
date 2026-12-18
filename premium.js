@@ -3,7 +3,7 @@
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const title=document.getElementById('heroTitle');let phrase=0;
 const phrases=['YAYININ HAZIR.|KEYFİNE BAK.','MAÇ HEYECANI.|SENİN EKRANINDA.','FİLM GECESİ.|ADJOY İLE.'];
-setInterval(()=>{if(reduced.matches||document.hidden)return;title.classList.add('changing');setTimeout(()=>{phrase=(phrase+1)%phrases.length;const[a,b]=phrases[phrase].split('|');title.innerHTML=a+'<br><em>'+b+'</em>';title.classList.remove('changing');},250)},4400);
+if(title&&!title.hasAttribute('data-title-fixed'))setInterval(()=>{if(reduced.matches||document.hidden)return;title.classList.add('changing');setTimeout(()=>{phrase=(phrase+1)%phrases.length;const[a,b]=phrases[phrase].split('|');title.innerHTML=a+'<br><em>'+b+'</em>';title.classList.remove('changing');},250)},4400);
 const notice=document.getElementById('privacyNotice');try{notice.hidden=localStorage.getItem('adjoy-privacy')==='seen'}catch{}document.getElementById('privacyClose').addEventListener('click',()=>{notice.hidden=true;try{localStorage.setItem('adjoy-privacy','seen')}catch{}});
 const word=document.getElementById('signatureWord'),canvas=document.getElementById('celebration'),ctx=canvas.getContext('2d');let particles=[],toggle=false,visible=false;
 const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting},{threshold:.15});observer.observe(word);
