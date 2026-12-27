@@ -464,6 +464,18 @@ dialog[open]{animation:appear .19s ease-out}
  #popup .priceTable thead th{font-size:.8rem}
  #popup .priceTable tbody th span{font-size:.77rem}
 }
+@media(max-height:810px){
+ #popup:has(.priceTable) .box{padding-top:20px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+ #popup .priceTable{margin-top:10px}
+ #popup .priceTable :is(th,td){padding-block:8px}
+ #popup .priceTable+.msg{margin-top:12px;padding-block:10px}
+ #popup .priceTable~.primary{margin-top:12px;min-height:48px}
+}
+@media(max-height:680px){
+ #popup .priceTable :is(th,td){padding-block:6px}
+ #popup .priceTable+.msg{margin-top:9px;padding-block:8px}
+ #popup:has(.priceTable) .box{padding-top:18px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+}
 @media(forced-colors:active){#popup .priceTable tr>:last-child{color:CanvasText}}
 
 
