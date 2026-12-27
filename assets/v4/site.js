@@ -49,7 +49,7 @@ function dropdown(title,id,options,value){
 
 const genres=[
  ['Canlı TV','Günün yayın akışı','Haberleri, gündüz programlarını ve akşam kuşağını yayın saatinde izle. Takip ettiğin kanalın bölgen için geçerli listede olup olmadığını sor.','Hangi kanalı izlemek istiyorsun?','Örn. Ulusal haber kanalları'],
- ['Spor','Maçtan önce kontrol et','Lig yayınlarından maç sonu yorumlarına kadar takip ettiğin karşılaşmayı bize yaz. Tarihi ve takımları da eklersen doğru yayını kontrol edebiliriz.','Hangi maçı ya da ligi arıyorsun?','Örn. Bu hafta sonundaki derbi'],
+ ['Spor','Maçtan önce kontrol et','Lig yayınlarından maç sonu yorumlarına kadar takip ettiğin karşılaşmayı bize yaz. Tarihi ve takımları da eklersen doğru yayını kontrol edebiliriz.','Hangi maçı ya da ligi arıyorsun?','Lig veya takım adı'],
  ['Film','Sinema kanalları ve film arşivi','Yayındaki filme katıl ya da arşivden seçip baştan izle. Aradığın filmin adını ve altyazı veya dublaj tercihini bize ilet.','Hangi filmi merak ediyorsun?','Örn. Türkçe dublajlı bilim kurgu filmleri'],
  ['Dizi','İstediğin sezonu bul','Dizileri yayın saatinde takip et veya arşivdeki bölümleri sana uygun zamanda aç. Dizi adını ve sezonu yazarak güncel bölümleri sor.','Hangi diziyi takip ediyorsun?','Dizi adı ve sezon numarası']
 ];
@@ -267,7 +267,7 @@ function chat(kind){
  const intro={contact:'Paket, kurulum veya başka bir konuda bize yazabilirsin.',renew:'Mevcut üyeliğin için geçerli süre ve fiyat seçeneklerini öğren.',test:'Cihazını seç. Test için uygun zamanı ve süreyi birlikte netleştirelim.',content:'Aradığın yayını yaz veya güncel içerik listesini iste.'};
  let fields=kind==='contact'?'<label class="field">Sorun veya isteğin (isteğe bağlı)<span><input id="support" maxlength="180" autocomplete="off" placeholder="Örn. TV modelim uyumlu mu?"></span></label>':customerRegion();
  if(isTest)fields+=dropdown('Cihazın','device',deviceNames(),chosenDevice+1);
- if(isTest||isContent)fields+='<label class="field">'+(isContent?genres[category][3]+' (isteğe bağlı)':'Ne izlemek istiyorsun? (isteğe bağlı)')+'<span><input id="wanted" maxlength="110" autocomplete="off" placeholder="Örn. Bu akşamki derbi"></span></label>';
+ if(isTest||isContent)fields+='<label class="field">'+(isContent?genres[category][3]+' (isteğe bağlı)':'Ne izlemek istiyorsun? (isteğe bağlı)')+'<span><input id="wanted" maxlength="110" autocomplete="off" placeholder="Örn. Belgesel kanalları"></span></label>';
  showBox(kind,names[kind],'<p>'+intro[kind==='device'?'test':kind]+'</p>'+fields+chatUI);
  if(isContent){$('#wanted').value=categoryInput.value;$('#wanted').placeholder=genres[category][4]}
  if(isTest)$('#wanted').value=trialWanted;
