@@ -484,51 +484,47 @@ dialog[open]{animation:appear .19s ease-out}
 
 /* Paket özellikleri ve ADJOY avantajları */
 .advantages{
-  --gold:#ffcc41;
-  position:relative;isolation:isolate;padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,88px);
-  color:#fafafa;text-align:center;
-  background:radial-gradient(ellipse 48% 65% at 0% 20%,#d592001c,transparent),
-             radial-gradient(ellipse 46% 63% at 100% 66%,#df891318,transparent),
-             linear-gradient(#0a0b0c,#07090c 70%,var(--coal));
-}
-.advantages::before{
-  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);
-  background-position:center top;background-size:60px 60px;
-  mask-image:linear-gradient(transparent,#000 22%,#000 77%,transparent);
+  --adv-heading:#c7ffe5;--adv-copy:#d1e7de;
+  padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,88px);
+  color:var(--adv-heading);text-align:center;
+  background:
+    radial-gradient(ellipse 62% 42% at 4% 6%,#08765891,transparent 90%),
+    radial-gradient(ellipse 50% 42% at 97% 40%,#086d536e,transparent 95%),
+    radial-gradient(ellipse 48% 32% at 25% 66%,#085a433d,transparent),
+    linear-gradient(166deg,#08372e 0%,#06241e 34%,var(--coal) 79%);
 }
 .advStrip,.advGrid{display:grid;list-style:none;margin:0;padding:0}
 .advStrip{grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.25vw,20px)}
 .advGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,28px)}
 .advStrip li,.advGrid article{
   display:flex;flex-direction:column;align-items:center;justify-content:center;
-  border:1px solid #ffffff1c;border-radius:18px;box-shadow:inset 0 1px #ffffff04,0 8px 20px #0001;
-  background:linear-gradient(125deg,#ffffff0c,#ffffff06),#0f101255;
+  border:1px solid #9fffd52b;border-radius:18px;box-shadow:inset 0 1px #ddfff408,0 8px 24px #00190f26;
+  background:linear-gradient(140deg,#acffdb0d,transparent 72%),#092d26d9;
 }
 .advStrip li{padding:24px 8px;min-height:clamp(158px,13vw,182px)}
 .advSymbol{
-  display:grid;place-items:center;color:var(--gold);width:52px;height:52px;border-radius:15px;margin-bottom:13px;
-  background:#0b0c0e38;border:1px solid #ffffff17;box-shadow:0 4px 16px #0001;
+  display:grid;place-items:center;color:var(--mint);width:52px;height:52px;border-radius:15px;margin-bottom:13px;
+  background:#63f3ba12;border:1px solid #63f3ba38;box-shadow:0 4px 18px #001e141a;
 }
 .advSymbol svg{display:block;width:27px;height:27px;stroke:currentColor;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .advStrip strong{font-size:clamp(.91rem,1.1vw,1.01rem);font-weight:800;line-height:1.35;letter-spacing:-.022em}
-.advStrip small{margin-top:6px;font-size:.855rem;color:#c1c5cc;line-height:1.42;text-wrap:balance}
-.advantages h2{color:var(--gold);font-size:clamp(2rem,3.25vw,2.95rem);letter-spacing:-.044em}
+.advStrip small{margin-top:6px;font-size:.855rem;color:var(--adv-copy);line-height:1.42;text-wrap:balance}
+.advantages h2{color:var(--mint);font-size:clamp(2rem,3.25vw,2.95rem);letter-spacing:-.044em}
 .advIntro{margin:clamp(52px,5.6vw,80px) auto clamp(32px,3.5vw,50px)}
-.advIntro p{font-size:clamp(1rem,1.3vw,1.12rem);color:#c6cad1;text-wrap:balance;margin:14px auto 0;max-width:740px;line-height:1.58}
+.advIntro p{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--adv-copy);text-wrap:balance;margin:14px auto 0;max-width:740px;line-height:1.58}
 .advGrid article{border-radius:22px;justify-content:flex-start;padding:clamp(26px,2.5vw,36px) clamp(19px,2vw,30px) 21px}
-.advGrid .advSymbol{width:70px;height:70px;border-radius:20px;margin-bottom:21px;border-color:#ffc42d45;background:linear-gradient(145deg,#ffd23c18,#ffa8150c)}
+.advGrid .advSymbol{width:70px;height:70px;border-radius:20px;margin-bottom:21px;border-color:#63f3ba47;background:linear-gradient(145deg,#63f3ba24,#38d79d0d)}
 .advGrid svg{width:33px;height:33px;stroke-width:2}
 .advGrid h3{font-weight:800;font-size:clamp(1.2rem,1.5vw,1.35rem);line-height:1.28;letter-spacing:-.028em}
-.advGrid p{font-size:.99rem;line-height:1.62;color:#c7cbd0;max-width:36ch;margin:14px auto 12px;text-wrap:pretty}
-.advGrid :is(a,button){margin-top:auto;min-height:40px;display:inline-flex;gap:9px;align-items:center;justify-content:center;font-weight:750;font-size:.91rem;color:#ffd464;border-radius:6px}
+.advGrid p{font-size:.99rem;line-height:1.62;color:var(--adv-copy);max-width:36ch;margin:14px auto 12px;text-wrap:pretty}
+.advGrid :is(a,button){margin-top:auto;min-height:40px;display:inline-flex;gap:9px;align-items:center;justify-content:center;font-weight:750;font-size:.91rem;color:var(--mint);border-radius:6px}
 .advGrid :is(a,button)::after{content:"";width:7px;height:7px;border-right:2px solid;border-top:2px solid;transform:rotate(45deg)}
-.advGrid :is(a,button):hover{text-decoration:underline;text-underline-offset:4px;color:#ffe59a}
-.advGrid :focus-visible{outline-color:var(--gold)}
-.advGrid article:focus-within{border-color:#ffce495e}
+.advGrid :is(a,button):hover{text-decoration:underline;text-underline-offset:4px;color:#abffda}
+.advGrid :focus-visible{outline-color:var(--mint)}
+.advGrid article:focus-within{border-color:#63f3ba96}
 @media(hover:hover){
   .advGrid article{transition:border-color .2s,background-color .2s}
-  .advGrid article:hover{border-color:#ffcc415e;background-color:#ffcc4108}
+  .advGrid article:hover{border-color:#63f3ba80;background-color:#0d3d31}
 }
 @media(max-width:1080px){
   .advStrip{grid-template-columns:repeat(3,minmax(0,1fr))}
