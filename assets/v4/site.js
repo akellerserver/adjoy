@@ -1,10 +1,10 @@
 'use strict';
 const changeAt=Date.parse("2027-01-15T00:00:00+03:00");
 const packages=[
- {zone:"tr",months:1,now:550,next:1000},
- {zone:"tr",months:3,now:950,next:1500},
- {zone:"tr",months:6,now:1350,next:2000},
- {zone:"tr",months:12,now:1950,next:2500},
+ {zone:"tr",months:1,now:550,next:650},
+ {zone:"tr",months:3,now:950,next:1150},
+ {zone:"tr",months:6,now:1350,next:1600},
+ {zone:"tr",months:12,now:1950,next:2350},
  {zone:"eu",months:12,now:75,next:90}
 ];
 const zoneLabel={tr:"Türkiye",eu:"Yurt dışı"};
